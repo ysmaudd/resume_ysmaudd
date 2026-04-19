@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<title>resume</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+}
+
+/* title */
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 90px;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s forwards;
+}
+
+/* layout */
+.grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+}
+
+/* photo */
+.photo {
+    width: 100%;
+    height: 410px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.4s;
+}
+
+.photo:hover {
+    transform: scale(1.03);
+}
+
+/* sections */
+.section {
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s forwards;
+}
+
+.section:nth-child(1){animation-delay: 0.2s;}
+.section:nth-child(2){animation-delay: 0.4s;}
+.section:nth-child(3){animation-delay: 0.6s;}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* list */
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 6px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+li:hover {
+    transform: translateX(5px);
+    color: #555;
+}
+
+/* skills */
+.skills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.skill {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.skill:hover {
+    background: #222;
+    color: #fff;
+}
+
+/* line */
+.line {
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* contacts */
+.contacts p {
+    margin: 5px 0;
+    transition: 0.2s;
+}
+
+.contacts p:hover {
+    color: #000;
+    transform: translateX(5px);
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+    color: #000;
+}
+
+/* animation */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* adaptive */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .title {
+        font-size: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">RESUME</div>
+
+<div class="grid">
+
+<!-- LEFT -->
+<div>
+
+<div class="photo">
+    <img class="photo" src="img/my_foto.jpg">
+</div>
+
+<p style="margin-top:15px;">
+студентка 2 курса «информационные системы и программирование». 
+</p>
+
+<div class="section">
+<h2>НАВЫКИ</h2>
+
+<div class="skills">
+<div class="skill">excel / sheets</div>
+<div class="skill">word / docs</div>
+<div class="skill">figma</div>
+<div class="skill">html / css</div>
+<div class="skill">ai / gpt</div>
+</div>
+</div>
+
+<div class="section contacts">
+<h2>CONTACT</h2>
+<a href="https://t.me/ysmaud">telegram</a>
+<a href="https://max.ru/u/f9LHodD0cOIQGz5xxJq6WbaE2uIJgCwoMjis_pPq_2XC8RPAp1X98MolF5Y">email</a>
+</div>
+
+</div>
+
+<!-- RIGHT -->
+<div>
+
+<div class="section">
+<h2>ABOUT ME</h2>
+<ul>
+<li>уверенный пользователь ПК</li>
+<li>работа с таблицами и документами</li>
+<li>структурирование информации</li>
+<li>внимательность к деталям</li>
+<li>поиск и анализ информации</li>
+<li>систематизация данных</li>
+</ul>
+</div>
+
+<div class="line"></div>
+
+<div class="section">
+<h2>ТЕКСТЫ И КОНТЕНТ</h2>
+<ul>
+<li>копирайтинг (уровень 2/3)</li>
+<li>написание текстов</li>
+<li>редактирование и рерайт</li>
+<li>грамотная письменная речь</li>
+</ul>
+</div>
+
+<div class="line"></div>
+
+<div class="section">
+<h2>SOFT SKILLS</h2>
+<ul>
+<li>быстро обучаюсь</li>
+<li>ответственная</li>
+<li>организованная</li>
+<li>самостоятельная</li>
+<li>умею расставлять приоритеты</li>
+<li>довожу задачи до результата</li>
+<li>работа с большим объемом информации</li>
+<li>коммуникабельность</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
